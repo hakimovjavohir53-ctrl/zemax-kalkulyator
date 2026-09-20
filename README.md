@@ -1,0 +1,2 @@
+# zemax-kalkulyator
+zo’r
